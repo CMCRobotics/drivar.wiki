@@ -1,3 +1,3 @@
 Welcome to the drivar wiki!
 
-[Holonomic convention]
+[[Holonomic convention]]
